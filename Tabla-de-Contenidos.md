@@ -6,26 +6,32 @@
 
 ## [2. Entorno de producción y desarrollo](#2. Entorno de producción y desarrollo)
 
-**3.Especificación de requisitos**
+## [3. Especificación de requisitos](#3. Especificación de requisitos)
 
-**4.Diseño**
+## [4. Diseño](#4. Diseño)
 
-- Tipo de servidor
+- Iterativo o Concurrente
 
-- Arquitectura del servidor
+- Concurrentes
 
-- Estructura del código
+## [5. Diagramas](#5. Diagramas)
 
-**5.Implementación**
+- Casos de Uso
 
-**6.Pruebas**
+- Arquitectura del Proyecto
 
-**7.Uso y ejemplos**
+## [6. Implementación](#6. Implementación)
 
-**8.Conclusiones**
+## [7. Pruebas](#7. Pruebas)
+
+- Media
+
+- Scripts
+- 
+## [8. Conclusiones](#8. Conclusiones)
 
 - Conclusiones técnicas
 
 - Conclusiones personales
-
-**9.Bibliografía**
+- 
+## [9. Bibliografía](#9. Bibliografía)
