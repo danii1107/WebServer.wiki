@@ -1,37 +1,32 @@
-## [1. Introducción](#1. Introducción)
+## [3. Introducción](#3. Introducción)
 
 - Presentación de la práctica
-
 - Descripción del servidor web a implementar
 
-## [2. Entorno de producción y desarrollo](#2. Entorno de producción y desarrollo)
+## [4. Entorno de producción y desarrollo](#4. Entorno de producción y desarrollo)
 
-## [3. Especificación de requisitos](#3. Especificación de requisitos)
+## [5. Especificación de requisitos](#5. Especificación de requisitos)
 
-## [4. Diseño](#4. Diseño)
+## [6. Diseño](#6. Diseño)
 
 - Iterativo o Concurrente
-
 - Concurrentes
 
-## [5. Diagramas](#5. Diagramas)
+## [7. Diagramas](#7. Diagramas)
 
 - Casos de Uso
-
 - Arquitectura del Proyecto
 
-## [6. Implementación](#6. Implementación)
+## [8. Implementación](#8. Implementación)
 
-## [7. Pruebas](#7. Pruebas)
+## [9. Pruebas](#9. Pruebas)
 
 - Media
-
 - Scripts
-- 
-## [8. Conclusiones](#8. Conclusiones)
+
+## [10. Conclusiones](#10. Conclusiones)
 
 - Conclusiones técnicas
-
 - Conclusiones personales
-- 
-## [9. Bibliografía](#9. Bibliografía)
+
+## [11. Bibliografía](#11. Bibliografía)
