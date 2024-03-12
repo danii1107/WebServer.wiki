@@ -1,4 +1,4 @@
-## [1.Introducción](#1.-Introducción)
+## [1. Introducción](#1-introducción)
 
 - Presentación de la práctica
 
