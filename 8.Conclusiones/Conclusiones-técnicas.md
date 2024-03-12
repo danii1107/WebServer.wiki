@@ -1,0 +1,3 @@
+**Conclusiones técnicas**
+
+ En resumen, desarrollar un servidor HTTP en lenguaje C representa un desafío considerable que demanda un profundo entendimiento de la programación web y los principios básicos de HTTP. Durante la implementación, nos enfrentamos a diversos problemas técnicos, tales como la creación de sockets para gestionar las conexiones entrantes, el manejo de las solicitudes HTTP recibidas, la gestión de múltiples conexiones simultáneas y la generación de respuestas HTTP adecuadas. Además, reconocimos la importancia de construir un servidor eficiente y escalable capaz de manejar una carga elevada de solicitudes simultáneas sin comprometer su rendimiento. 
