@@ -1,4 +1,4 @@
-## Para el desarrollo de la práctica se ha usado:
+#### Para el desarrollo de la práctica se ha usado:
 
 - Unix/Ubuntu22.04
 - gcc 12.3.0
