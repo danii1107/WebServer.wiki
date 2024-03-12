@@ -1,0 +1,3 @@
+**Conclusiones personales**
+
+ En nuestra experiencia personal, desarrollar un servidor HTTP en lenguaje C representó un reto considerable. Adquirimos un amplio conocimiento sobre los fundamentos de la programación web y HTTP, así como valiosas habilidades en el diseño e implementación de servidores eficientes y escalables. Sin embargo, también nos enfrentamos a dificultades durante el proceso. En particular, la gestión de múltiples conexiones simultáneas y la generación de respuestas HTTP correctas fueron aspectos que nos resultaron difíciles de dominar. En general, consideramos que este proyecto fue una experiencia enriquecedora que nos permitió desarrollar habilidades técnicas importantes y mejorar nuestra comprensión de la programación web.
